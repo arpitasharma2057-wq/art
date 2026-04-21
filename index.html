@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtVerse | Global Art Exhibition & Creative Hub</title>
+    <meta name="description" content="Showcase your artwork, participate in creative challenges, and explore the global art gallery at ArtVerse.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">ArtVerse</div>
+        
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#gallery">Exhibition</a></li>
+            <li><a href="#activities">Challenges</a></li>
+            <li><a href="#studio">Studio</a></li>
+            <li><a href="#upload">Join Gallery</a></li>
+        </ul>
+
+        <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <div class="theme-toggle" id="theme-toggle" title="Toggle Light/Dark Mode">
+                <i class="fas fa-moon icon-moon"></i>
+                <i class="fas fa-sun icon-sun"></i>
+                <div class="toggle-ball"></div>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="paint-blob blob-1"></div>
+        <div class="paint-blob blob-2"></div>
+        <div class="paint-blob blob-3"></div>
+
+        <div class="hero-content">
+            <span class="section-label">Where Creativity Lives</span>
+            <h1>The Digital <span class="gradient-text">Exhibition</span> for Modern Artists</h1>
+            <p>Join a global community of creators. Showcase your masterpieces, engage in fun artistic challenges, and find your creative mood.</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn-primary">Explore Gallery <i class="fas fa-arrow-right"></i></a>
+                <a href="#studio" class="btn-outline">Try the Studio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery">
+        <div class="section-header">
+            <span class="section-label">Live Exhibition</span>
+            <h2>Featured Masterpieces</h2>
+            <p>Discover breathtaking works from artists around the world. Filter by style to find what inspires you.</p>
+        </div>
+
+        <div class="gallery-controls">
+            <button class="filter-btn active" data-filter="all">All Styles</button>
+            <button class="filter-btn" data-filter="abstract">Abstract</button>
+            <button class="filter-btn" data-filter="digital">Digital</button>
+            <button class="filter-btn" data-filter="portrait">Portrait</button>
+            <button class="filter-btn" data-filter="landscape">Landscape</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Art Card 1 -->
+            <div class="art-card" data-category="abstract">
+                <div class="card-img-wrap">
+                    <img src="art1.png" alt="Ethereal Flows" class="card-img">
+                    <span class="badge">Featured</span>
+                </div>
+                <div class="card-body">
+                    <h3>Ethereal Flows</h3>
+                    <p class="artist">by Arpita Sharma</p>
+                    <div class="card-actions">
+                        <div class="likes">
+                            <i class="fas fa-heart heart"></i>
+                            <span class="count">1.2k</span>
+                        </div>
+                        <button class="btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Card 2 -->
+            <div class="art-card" data-category="digital">
+                <div class="card-img-wrap">
+                    <img src="art2.png" alt="Neon Reflections" class="card-img">
+                    <span class="badge">Trending</span>
+                </div>
+                <div class="card-body">
+                    <h3>Neon Reflections</h3>
+                    <p class="artist">by CyberGhost</p>
+                    <div class="card-actions">
+                        <div class="likes">
+                            <i class="fas fa-heart heart"></i>
+                            <span class="count">850</span>
+                        </div>
+                        <button class="btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Card 3 -->
+            <div class="art-card" data-category="portrait">
+                <div class="card-img-wrap">
+                    <img src="art3.png" alt="The Silent Gaze" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>The Silent Gaze</h3>
+                    <p class="artist">by Julian V.</p>
+                    <div class="card-actions">
+                        <div class="likes">
+                            <i class="fas fa-heart heart"></i>
+                            <span class="count">420</span>
+                        </div>
+                        <button class="btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">View</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Art Card 4 -->
+            <div class="art-card" data-category="abstract">
+                <div class="card-img-wrap">
+                    <img src="art4.png" alt="Geometric Chaos" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>Geometric Chaos</h3>
+                    <p class="artist">by Minimalist</p>
+                    <div class="card-actions">
+                        <div class="likes">
+                            <i class="fas fa-heart heart"></i>
+                            <span class="count">310</span>
+                        </div>
+                        <button class="btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Studio Section (Drawing Canvas) -->
+    <section class="section" id="studio">
+        <div class="section-header">
+            <span class="section-label">Creator Studio</span>
+            <h2>Sketch Your Idea</h2>
+            <p>Use our mini-canvas to quickly draft a concept or just doodle for fun!</p>
+        </div>
+
+        <div class="canvas-section">
+            <div class="canvas-toolbar">
+                <input type="color" id="colorPicker" value="#c084fc">
+                <input type="range" id="lineWidth" min="1" max="20" value="5">
+                <button id="clearCanvas">Clear</button>
+                <button id="saveCanvas" class="btn-primary" style="padding: 0.5rem 1rem;">Save Result</button>
+            </div>
+            <canvas id="drawCanvas"></canvas>
+        </div>
+    </section>
+
+    <!-- Activities & Challenges Section -->
+    <section class="section" id="activities">
+        <div class="section-header">
+            <span class="section-label">Fun Activities</span>
+            <h2>Weekly Art Challenges</h2>
+            <p>Level up your skills by completing these creative tasks.</p>
+        </div>
+
+        <div class="activities-grid">
+            <div class="activity-card">
+                <div class="emoji">🍎</div>
+                <span class="tag tag-easy">Easy</span>
+                <h3>The 5-Minute Fruit</h3>
+                <p>Draw any fruit in exactly 5 minutes. No more, no less!</p>
+                <div class="progress-bar"><div class="fill" style="width: 70%;"></div></div>
+            </div>
+
+            <div class="activity-card">
+                <div class="emoji">🌈</div>
+                <span class="tag tag-medium">Medium</span>
+                <h3>Limited Palette</h3>
+                <p>Create a portrait using only 3 specific colors of your choice.</p>
+                <div class="progress-bar"><div class="fill" style="width: 30%;"></div></div>
+            </div>
+
+            <div class="activity-card">
+                <div class="emoji">🤖</div>
+                <span class="tag tag-hard">Hard</span>
+                <h3>Cyber-Me</h3>
+                <p>Design a robotic version of yourself with intricate details.</p>
+                <div class="progress-bar"><div class="fill" style="width: 10%;"></div></div>
+            </div>
+
+            <div class="activity-card">
+                <div class="emoji">🎨</div>
+                <span class="tag tag-fun">Fun</span>
+                <h3>Mood Palette</h3>
+                <p>Set your mood below and generate a color palette for your next piece!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mood Board Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2>Set Your Mood</h2>
+            <p>Select how you're feeling and we'll suggest a creative vibe.</p>
+        </div>
+
+        <div class="mood-options">
+            <button class="mood-btn" data-mood="energetic">
+                🔥 <span>Energetic</span>
+            </button>
+            <button class="mood-btn" data-mood="calm">
+                🌊 <span>Calm</span>
+            </button>
+            <button class="mood-btn" data-mood="mysterious">
+                🌌 <span>Mysterious</span>
+            </button>
+            <button class="mood-btn" data-mood="joyful">
+                ✨ <span>Joyful</span>
+            </button>
+        </div>
+
+        <div id="mood-result" class="mood-result">
+            <h3 id="mood-title">Energetic Vibe</h3>
+            <p id="mood-desc" style="margin-bottom: 1.5rem;">Use high-contrast colors like neon orange and deep black. Think bold lines and sharp angles.</p>
+            <div class="palette-display" id="palette-display">
+                <!-- Palette colors generated by JS -->
+            </div>
+            <button class="btn-outline" id="regen-palette">New Palette</button>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="section" id="upload">
+        <div class="section-header">
+            <span class="section-label">Be Part of Us</span>
+            <h2>Submit Your Artwork</h2>
+            <p>Ready to show the world? Upload your latest creation here.</p>
+        </div>
+
+        <div class="upload-area" id="drop-zone">
+            <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <h3>Drag & Drop Files</h3>
+            <p>PNG, JPG or WebP up to 10MB</p>
+        </div>
+
+        <form class="upload-form" id="upload-form">
+            <div class="form-group">
+                <label>Artwork Title</label>
+                <input type="text" placeholder="e.g. Midnight Dreams" required>
+            </div>
+            <div class="form-group">
+                <label>Style / Category</label>
+                <select>
+                    <option value="abstract">Abstract</option>
+                    <option value="digital">Digital</option>
+                    <option value="portrait">Portrait</option>
+                    <option value="landscape">Landscape</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Artist Name</label>
+                <input type="text" placeholder="How you want to be credited" required>
+            </div>
+            <div class="form-group">
+                <label>Description</label>
+                <textarea placeholder="Tell us the story behind this piece..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Post to Exhibition</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#activities">Tasks</a>
+            <a href="#studio">Studio</a>
+        </div>
+        <p>&copy; 2026 ArtVerse. Crafted for creators by Antigravity.</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-lb" id="close-lb">&times;</button>
+        <img src="" alt="Full view" id="lb-img">
+        <div class="lb-info">
+            <h3 id="lb-title">Artwork Title</h3>
+            <p id="lb-artist">by Artist Name</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Task completed successfully!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
